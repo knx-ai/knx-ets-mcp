@@ -1,5 +1,7 @@
 # knx-ets-mcp
 
+This is an open source concept. If you have not a test license please use official signed alternative like https://knx-mcp.com/de/
+
 Control KNX **ETS 5/6** from an AI coding assistant. `knx-ets-mcp` connects
 MCP-capable assistants — **Claude Code**, **Codex**, and the like — to your open ETS
 project so they can help you **create a new project, maintain an existing one, or tidy one
