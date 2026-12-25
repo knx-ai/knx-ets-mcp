@@ -19,8 +19,8 @@ from knx_ets_mcp.transport.base import Transport
 
 # Limits
 _CONNECT_TIMEOUT = 10.0  # seconds
-_READ_TIMEOUT = 30.0  # seconds
-_MAX_FRAME = 16 * 1024 * 1024  # 16 MB max response frame
+_READ_TIMEOUT = 60.0  # seconds
+_MAX_FRAME = 128 * 1024 * 1024  # 128 MB max response frame (OpenKNX devices can exceed 16 MB)
 
 
 class NamedPipeTransport(Transport):
